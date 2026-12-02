@@ -3,13 +3,9 @@
 **Die Seite liegt hier: <https://polaris-rub.github.io/demo-links/>**  
 *The site lives here: <https://polaris-rub.github.io/demo-links/>*
 
-Dieses Repository enthält den Quelltext der GitHub-Pages-Seite mit Links zu den POLARIS-Demos (Learning Analytics mit Moodle).  
-Es gibt nichts zum Ausführen.  
-Die Seiten werden direkt von GitHub Pages ausgeliefert.
+Dieses Repository enthält den Quelltext der GitHub-Pages-Seite mit Links zu den POLARIS-Demos (Learning Analytics mit Moodle). Es gibt nichts zum Ausführen, die Seiten werden direkt von GitHub Pages ausgeliefert.
 
-*This repository holds the source of the GitHub Pages site with links to the POLARIS demos (learning analytics with Moodle).*  
-*There is nothing to run.*  
-*GitHub Pages serves the files directly.*
+*This repository holds the source of the GitHub Pages site with links to the POLARIS demos (learning analytics with Moodle). There is nothing to run, GitHub Pages serves the files directly.*
 
 | Seite / Page | Inhalt / Content |
 | --- | --- |
